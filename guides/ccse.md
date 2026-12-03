@@ -13,7 +13,7 @@
 
 ## Sources
 
-- https://examenes.cervantes.es/es/ccse/cuanto
+- https://cervantes.org/es/examenes/ccse
 - https://examenes.cervantes.es/es/ccse/cuando
 
 *Last verified: 2026-10-12*

@@ -25,7 +25,7 @@
 
 ## Sources
 
-- https://examenes.cervantes.es/es/dele/examenes/a2
+- https://www.dele.org/espanol/home/derechos-inscripcion
 - https://examenes.cervantes.es/es/dele/como
 - https://examenes.cervantes.es/sites/default/files/ic-tabla-precios-dele-2026.pdf
 - https://examenes.cervantes.es/es/dele/cuando

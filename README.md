@@ -24,8 +24,8 @@ Open, source-linked facts about the language exams people take for **citizenship
 | Exam | Pass rule | Fee | Official source | Practice |
 |---|---|---|---|---|
 | [CIPLE A2](guides/ciple-a2.md) | 55% overall, no per-section minimum | €95 | [CAPLE](https://caple.letras.ulisboa.pt/exame/2/ciple) | [Prep2Go mocks](https://www.prep2go.study/ciple-a2) |
-| [DELE A2](guides/dele-a2.md) | ≥30/50 in each of 2 groups (reading+writing; listening+speaking) | €138 (Spain, 2026) | [Instituto Cervantes](https://examenes.cervantes.es/es/dele/examenes/a2) | [Prep2Go mocks](https://www.prep2go.study/dele-a2) |
-| [CCSE](guides/ccse.md) | not verified | €85 (2 attempts) | [Instituto Cervantes](https://examenes.cervantes.es/es/ccse/cuanto) | — |
+| [DELE A2](guides/dele-a2.md) | ≥30/50 in each of 2 groups (reading+writing; listening+speaking) | €138 (Spain, 2026) | [Instituto Cervantes](https://www.dele.org/espanol/home/derechos-inscripcion) | [Prep2Go mocks](https://www.prep2go.study/dele-a2) |
+| [CCSE](guides/ccse.md) | not verified | €85 (2 attempts) | [Instituto Cervantes](https://cervantes.org/es/examenes/ccse) | — |
 | [DELF A2](guides/delf-a2.md) | ≥50/100 and ≥5/25 per paper | set by centre | [France Éducation international](https://www.france-education-international.fr/diplome/delf-tout-public) | [Prep2Go mocks](https://www.prep2go.study/delf-a2) |
 | [DELF B1](guides/delf-b1.md) | ≥50/100 and ≥5/25 per paper | set by centre | [France Éducation international](https://www.france-education-international.fr/diplome/delf-tout-public) | — |
 | [DELF B2](guides/delf-b2.md) | ≥50/100 and ≥5/25 per paper | set by centre | [France Éducation international](https://www.france-education-international.fr/diplome/delf-tout-public) | [Prep2Go mocks](https://www.prep2go.study/delf-b2-mock-test) |
